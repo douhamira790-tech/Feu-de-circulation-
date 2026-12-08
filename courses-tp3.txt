@@ -1,3 +1,4 @@
 pain
 lait
-oeufs
+œufs
+fromage
